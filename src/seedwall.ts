@@ -78,7 +78,8 @@ export class SeedwallClient {
 
   constructor(
     readonly baseUrl: string = process.env.SEEDWALL_URL ?? DEFAULT_BASE_URL,
-    private readonly fetchImpl: typeof fetch = fetch,
+    // Wrapped, not passed bare: Cloudflare Workers throws "Illegal invocation" when fetch is called as a method.
+    private readonly fetchImpl: typeof fetch = (input, init) => fetch(input, init),
   ) {}
 
   private url(path: string): string {

@@ -9,7 +9,9 @@
     "dev": "tsx watch src/http.ts",
     "start": "node dist/http.js",
     "stdio": "tsx src/stdio.ts",
-    "smoke": "tsx scripts/smoke.ts"
+    "smoke": "tsx scripts/smoke.ts",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy"
   },
   "license": "MIT",
   "dependencies": {
@@ -22,7 +24,8 @@
     "@types/node": "^22.20.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.0",
+    "wrangler": "^4.176.1"
   },
   "type": "module",
   "private": true,
