@@ -7,7 +7,7 @@
     "name": "Suryansh"
   },
   "homepage": "https://seedwall.suryansh.work",
-  "repository": "https://github.com/Suryansh-Codes2209/seedwall-mcp",
+  "repository": "https://github.com/pigment-render/seedwall-mcp",
   "license": "MIT",
   "keywords": [
     "seedwall",
@@ -19,5 +19,5 @@
     "wallpaper"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://github.com/Suryansh-Codes2209/seedwall-mcp#privacy"
+  "privacyPolicyUrl": "https://github.com/pigment-render/seedwall-mcp#privacy"
 }
