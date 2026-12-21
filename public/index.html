@@ -174,7 +174,7 @@
       <a href="#quick-start">Quick start</a>
       <a href="#tools" class="hide-sm">Tools</a>
       <a href="#looks" class="hide-sm">Looks</a>
-      <a href="https://github.com/Suryansh-Codes2209/seedwall-mcp" class="hide-sm">GitHub</a>
+      <a href="https://github.com/pigment-render/seedwall-mcp" class="hide-sm">GitHub</a>
       <button type="button" id="theme" aria-label="Toggle dark mode">◐</button>
     </nav>
   </div>
@@ -240,7 +240,7 @@
               <span class="step">Claude Code · recommended</span>
               <h3>Install the plugin</h3>
               <p>This gives you the tools plus a skill that wires the art into your project: assets, CSS, dark mode and a contrast check. <a href="#plugin">What it does →</a></p>
-              <div class="code"><pre>claude plugin marketplace add Suryansh-Codes2209/seedwall-mcp
+              <div class="code"><pre>claude plugin marketplace add pigment-render/seedwall-mcp
 claude plugin install seedwall@seedwall</pre><button class="btn copy" type="button">Copy</button></div>
             </div>
             <div class="card">
@@ -379,7 +379,7 @@ Resolved params: {"bg":"#2e3440","line":"#eceff4","levels":22,"text.none":true,�
             <li><strong>Wires it in</strong>: CSS <code>cover</code> or <code>next/image</code> with <code>fill</code>, decorative markup (<code>alt=""</code>), a scrim for contrast, a dark-mode version with the same seed, and an optional portrait version for phones.</li>
             <li><strong>Checks WCAG contrast</strong> for the headline over the art, and leaves a comment with the studio link so anyone can regenerate the art later.</li>
           </ol>
-          <p class="muted">Source: <a href="https://github.com/Suryansh-Codes2209/seedwall-mcp/tree/main/plugin">plugin/</a> on GitHub.</p>
+          <p class="muted">Source: <a href="https://github.com/pigment-render/seedwall-mcp/tree/main/plugin">plugin/</a> on GitHub.</p>
         </section>
 
         <section class="doc" id="how">
@@ -402,7 +402,7 @@ Resolved params: {"bg":"#2e3440","line":"#eceff4","levels":22,"text.none":true,�
               <tr><td>Auth</td><td class="desc">None. All the data is public.</td></tr>
               <tr><td>Limits</td><td class="desc">At most 6144 px per side. Bigger requests are scaled down to fit, keeping the aspect ratio.</td></tr>
               <tr><td>Errors</td><td class="desc">Unknown looks, presets or themes come back as tool errors (<code>isError: true</code>) with a message listing the valid options.</td></tr>
-              <tr><td>Source</td><td class="desc"><a href="https://github.com/Suryansh-Codes2209/seedwall-mcp">seedwall-mcp</a> (server + plugin) · <a href="https://github.com/Suryansh-Codes2209/Seedwall">Seedwall</a> (generators + API)</td></tr>
+              <tr><td>Source</td><td class="desc"><a href="https://github.com/pigment-render/seedwall-mcp">seedwall-mcp</a> (server + plugin) · <a href="https://github.com/pigment-render/Seedwall">Seedwall</a> (generators + API)</td></tr>
             </tbody>
           </table></div>
         </section>
@@ -434,7 +434,7 @@ curl "https://seedwall.suryansh.work/api/render?g=topographic&amp;t=nord&amp;w=1
           <h2>FAQ &amp; troubleshooting</h2>
           <details><summary>Opening this URL in a browser shows this page, not the MCP server. Is it working?</summary><div>Yes. The MCP endpoint is <code>/mcp</code>, and it only answers MCP <code>POST</code> requests. Paste <code>https://mcp.seedwall.suryansh.work/mcp</code> into your client, not this page's URL.</div></details>
           <details><summary>claude.ai says it can't connect</summary><div>Check that the URL ends in <code>/mcp</code> and that the OAuth fields are empty, since the server needs no auth. Custom connectors may need to be enabled by your workspace admin on Team and Enterprise plans.</div></details>
-          <details><summary>The tools appear but every call fails</summary><div>The server forwards renders to seedwall.suryansh.work. If that site is down, the tool error says so. Try again in a minute, or <a href="https://github.com/Suryansh-Codes2209/seedwall-mcp/issues/new">open an issue</a>.</div></details>
+          <details><summary>The tools appear but every call fails</summary><div>The server forwards renders to seedwall.suryansh.work. If that site is down, the tool error says so. Try again in a minute, or <a href="https://github.com/pigment-render/seedwall-mcp/issues/new">open an issue</a>.</div></details>
           <details><summary>Can I use the images commercially?</summary><div>Yes. The art is generated for you from your parameters. The code is MIT licensed. Credit is appreciated but not required.</div></details>
           <details><summary>Will the image at a URL ever change?</summary><div>Output is deterministic for a given Seedwall release, but a generator fix could change pixels. That's why the plugin downloads files into your repo. Hotlink only when you want a live, daily-changing image (such as <code>/api/daily</code>).</div></details>
           <details><summary>Can I self-host it?</summary><div>Yes. Clone the repo, run <code>npm install &amp;&amp; npm run dev</code>, and point <code>SEEDWALL_URL</code> at your own Seedwall instance if you have one. It deploys to Vercel as is.</div></details>
@@ -452,7 +452,7 @@ curl "https://seedwall.suryansh.work/api/render?g=topographic&amp;t=nord&amp;w=1
 <footer>
   <div class="wrap">
     <span>Seedwall MCP · by <a href="https://suryansh.work/">Suryansh Chaudhary</a> · MIT</span>
-    <span><a href="https://seedwall.suryansh.work">seedwall.suryansh.work</a> · <a href="https://seedwall.suryansh.work/claude">/claude</a> · <a href="https://github.com/Suryansh-Codes2209/seedwall-mcp">GitHub</a></span>
+    <span><a href="https://seedwall.suryansh.work">seedwall.suryansh.work</a> · <a href="https://seedwall.suryansh.work/claude">/claude</a> · <a href="https://github.com/pigment-render/seedwall-mcp">GitHub</a></span>
   </div>
 </footer>
 

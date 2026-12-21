@@ -29,7 +29,7 @@ All of them are read-only. The server is stateless and holds no data; rendering 
 **Claude Code**:
 
 ```bash
-claude plugin marketplace add Suryansh-Codes2209/seedwall-mcp
+claude plugin marketplace add pigment-render/seedwall-mcp
 claude plugin install seedwall@seedwall
 ```
 
