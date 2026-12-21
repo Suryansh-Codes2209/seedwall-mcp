@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "seedwall-mcp",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // /mcp goes to the Worker; other paths are served from public/ (the docs page and icons).
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/mcp", "/api/mcp", "/health"] },
+  "routes": [{ "pattern": "mcp.seedwall.suryansh.work", "custom_domain": true }],
+  "observability": { "enabled": true }
+}
